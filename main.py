@@ -10,7 +10,9 @@ PUNCH = "and still fail the one with the bicycle."
 
 LINE = SETUP + " " + PUNCH
 
-assert 1 <= len(LINE) <= 200, f"entry must be 1-200 chars, got {len(LINE)}"
+# Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters.
+MAX_CHARS = 200
+assert 1 <= len(LINE) <= MAX_CHARS, f"entry must be 1-{MAX_CHARS} chars, got {len(LINE)}"
 assert "\n" not in LINE, "entry must be a single line"
 
 
